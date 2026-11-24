@@ -25,6 +25,12 @@ This page translates the current UI shell, route structure, and UX design notes 
 
 Source note: the live shell exposes more route entries than this table. The six-screen model is the design grouping used by the `ux/` documentation set.
 
+### Local Main Menu
+
+From the Operations Desk, choose **Main Menu** (`/main-menu`). It opens the shared **Settings** and enables **Continue** when the active campaign can be verified against its local save. Continue returns to the same campaign at the Operations Desk. If the save cannot be confirmed, the menu leaves it untouched.
+
+The default route (`/`) remains the Operations Desk. This is the local menu and resume flow, not a full campaign-start flow. See [the merged Main Menu change](https://github.com/JamesJedi420/containment-protocol/pull/5099) and [the corresponding Pages deployment](https://github.com/JamesJedi420/containment-protocol/actions/runs/45386473488) (`7667f198`).
+
 ### Placement of the `advanceWeek` interaction
 
 `advanceWeek` is currently exposed in the Operations desk inside the `Simulation controls` panel on `DashboardPage`. The action flows through `useGameStore().advanceWeek()`, which calls the canonical domain transition in `src/domain/sim/advanceWeek.ts`.
