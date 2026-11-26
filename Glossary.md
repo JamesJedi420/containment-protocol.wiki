@@ -55,6 +55,12 @@ flowchart LR
 | Fabrication | Deterministic production and queue-based material conversion for equipment and supplies. |
 | Scouting | Candidate-intel workflow surfaced through recruitment scouting events such as `recruitment.scouting_initiated` and `recruitment.scouting_refined`. |
 
+### Reading the Latest Report
+
+**Latest Report** summarizes a completed campaign week. Its funding, coaching, and fatigue entries describe recorded history, not current balances, assignments, or roster state. For current coaching, follow the link to **Instructor Assignments** in Training Division. A quiet coaching week and incomplete records have different messages.
+
+See the published changes for [week-close funding](https://github.com/JamesJedi420/containment-protocol/pull/5112), [weekly coaching assignments](https://github.com/JamesJedi420/containment-protocol/pull/5114), and [week-close team fatigue](https://github.com/JamesJedi420/containment-protocol/pull/5115).
+
 ## Pressure & Friction Mechanics
 
 | Term | Definition | Implementation reference |
