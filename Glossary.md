@@ -59,6 +59,8 @@ flowchart LR
 
 **Latest Report** summarizes a completed campaign week. Its funding, coaching, and fatigue entries describe recorded history, not current balances, assignments, or roster state. For current coaching, follow the link to **Instructor Assignments** in Training Division. A quiet coaching week and incomplete records have different messages.
 
+**Week N totals** are historical. The **Current unresolved cases** section on the Front Desk shows what is still open now, including cases that carried forward unchanged. If the Week N detail page says **No unresolved cases were recorded**, that does not mean the current board is empty. Use **Review triage** or **Review active operation** to check the next action, or open the **Open Cases board** for the full list. See the [first-run guide](https://github.com/JamesJedi420/containment-protocol/blob/9ba921d6e48fd6ea27236c48dbc51266b90c3189/docs/first-run-week-loop.md#review-the-completed-week).
+
 See the published changes for [week-close funding](https://github.com/JamesJedi420/containment-protocol/pull/5112), [weekly coaching assignments](https://github.com/JamesJedi420/containment-protocol/pull/5114), and [week-close team fatigue](https://github.com/JamesJedi420/containment-protocol/pull/5115).
 
 ## Pressure & Friction Mechanics
