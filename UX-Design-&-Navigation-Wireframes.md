@@ -29,6 +29,10 @@ Source note: the live shell exposes more route entries than this table. The six-
 
 From the Operations Desk, choose **Main Menu** (`/main-menu`). It opens the shared **Settings** and enables **Continue** when the active campaign can be verified against its local save. Continue returns to the same campaign at the Operations Desk. If the save cannot be confirmed, the menu leaves it untouched.
 
+If **Continue** is unavailable, the menu explains why, including when a previously detected save can no longer be verified. You can still Tab to **Settings**. See [the Continue accessibility update](https://github.com/JamesJedi420/containment-protocol/pull/5151).
+
+Choose **Exit** for browser-specific guidance: close the tab to leave the game. To stay, select **Stay in game** or press Escape; focus returns to **Exit**. Opening or dismissing the dialog does not change the campaign save. See [the Exit update](https://github.com/JamesJedi420/containment-protocol/pull/5152) and [its Pages deployment](https://github.com/JamesJedi420/containment-protocol/actions/runs/46158784489) (`fac16fd1`).
+
 The default route (`/`) remains the Operations Desk. This is the local menu and resume flow, not a full campaign-start flow. See [the merged Main Menu change](https://github.com/JamesJedi420/containment-protocol/pull/5099) and [the corresponding Pages deployment](https://github.com/JamesJedi420/containment-protocol/actions/runs/45386473488) (`7667f198`).
 
 ### Placement of the `advanceWeek` interaction
