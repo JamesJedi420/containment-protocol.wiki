@@ -81,6 +81,12 @@ Representative wireframe:
 +-----------------------------------------------------------+
 ```
 
+#### Keyboard navigation: opening and returning from the first intel dossier
+
+In the first-dossier triage panel on **Cases**, activate **Open intel dossier** to inspect the dossier in **Intel**. Use the game's **Back** button or your browser's Back command to return to the same Cases entry. Keyboard focus returns to **Open intel dossier**, so you can press Tab to continue through the triage controls instead of starting at the case filters.
+
+This focus behavior is specific to returning to the Cases entry that opened the dossier. Going Back does not change your campaign save. See the [merged navigation change](https://github.com/JamesJedi420/containment-protocol/pull/5160) and the [verified public deployment](https://github.com/JamesJedi420/containment-protocol/actions/runs/46259549190).
+
 ### Agency Strategic View
 
 The current `AgencyPage` surfaces rollups and status panels rather than literal charts:
