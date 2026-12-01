@@ -87,6 +87,12 @@ In the first-dossier triage panel on **Cases**, activate **Open intel dossier** 
 
 This focus behavior is specific to returning to the Cases entry that opened the dossier. Going Back does not change your campaign save. See the [merged navigation change](https://github.com/JamesJedi420/containment-protocol/pull/5160) and the [verified public deployment](https://github.com/JamesJedi420/containment-protocol/actions/runs/46259549190).
 
+#### Keyboard navigation: returning from a weekly report
+
+On the **Front Desk**, open **Latest Report → All reports**. From the **Weekly reports** archive, activate a week link to open its dossier. Use the game's **Back** button or your browser's Back command to return to the archive. Keyboard focus returns to the same week link, so Tab continues from that row. Returning from the archive to the Front Desk restores focus to **All reports**.
+
+These are two separate return steps. See the [Front Desk shortcut fix](https://github.com/JamesJedi420/containment-protocol/pull/5181), the [archive row fix](https://github.com/JamesJedi420/containment-protocol/pull/5182), and the [verified public deployment](https://github.com/JamesJedi420/containment-protocol/actions/runs/46677051252).
+
 ### Agency Strategic View
 
 The current `AgencyPage` surfaces rollups and status panels rather than literal charts:
