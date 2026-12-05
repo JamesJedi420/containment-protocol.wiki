@@ -97,6 +97,10 @@ flowchart LR
   D --> H --> L
 ```
 
+### Browser-level regression evidence
+
+- **Browser replay evidence:** The [seeded weekly-loop browser test](https://github.com/JamesJedi420/containment-protocol/blob/941d05b58a75d9c6b571851ce759f852af1ad4e4/e2e/milestone2-weekly-loop.spec.ts) compares two fresh contexts. It checks that the deferral warning is visible and available from the keyboard before commitment, then compares the case-specific explanation in the weekly report across both runs. This is evidence for one scripted path, not proof of all campaign outcomes.
+
 ## Edge-Case Checklist
 
 ### Simulation edge cases
