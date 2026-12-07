@@ -188,3 +188,7 @@ classDiagram
 | tag strictness | Use only canonical tags defined in `tags.ts`. Freeform tags create unreachable or untestable routing states. |
 | outcome bucketing | Author all three player-facing result bands: success, partial, and failure. Runtime helpers also expose `strong` and `catastrophic`, but authors must at minimum cover the standard operational bands. |
 
+## Visual sourcing for contributors
+
+- Reuse approved project art when it fits. For textures, lighting references (HDRIs), or stock props, [the Poly Haven sourcing guide](https://github.com/JamesJedi420/containment-protocol/blob/7fa67645a567fe7be54e8db7d508ce50dfc15c62/docs/scenario-integration.md#poly-haven-inputs-for-game-art) explains how to check the asset rights and record the source, author, selected variant and edits. A sourced reference is not an approved game asset.
+- For standard interface symbols, reuse a suitable Lucide icon first. If you need an Iconify alternative, check the collection license, include any required notice, and bundle the SVG locally. See [UI icon sourcing](https://github.com/JamesJedi420/containment-protocol/blob/8dbfe2cce8e2b53840a119cbe291d860d4c59338/docs/agent-operating-manual.md) for the project convention.
