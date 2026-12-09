@@ -99,6 +99,8 @@ flowchart LR
 
 ### Browser-level regression evidence
 
+- **Week-close report return focus:** Open the completed weekly report from its announcement using the keyboard. Browser Back and in-game Back return focus to the original announcement only if it still points to that report; otherwise focus moves to main content. Forward retains main-content focus. See the [Chromium regression](https://github.com/JamesJedi420/containment-protocol/blob/65afaeef6a7c33964453cc781a47d87f3de8a283/e2e/a11y-keyboard-landmarks.spec.ts#L319) for the scripted case.
+
 - **Help keyboard focus:** On the same screen, opening global **Help** with Enter and closing it with Escape should return focus to the Help button. On browser Back or Forward to a different screen, the dialog should close or stay closed and focus should move to the destination's main landmark. See the [Chromium regression at the shipped revision](https://github.com/JamesJedi420/containment-protocol/blob/bd4ffe1867d484eb2390e5762d70eae0bb837946/e2e/reference-library.spec.ts) and the [live verification](https://github.com/JamesJedi420/containment-protocol/pull/5249#lane-c-release-verification).
 - **Browser replay evidence:** The [seeded weekly-loop browser test](https://github.com/JamesJedi420/containment-protocol/blob/941d05b58a75d9c6b571851ce759f852af1ad4e4/e2e/milestone2-weekly-loop.spec.ts) compares two fresh contexts. It checks that the deferral warning is visible and available from the keyboard before commitment, then compares the case-specific explanation in the weekly report across both runs. This is evidence for one scripted path, not proof of all campaign outcomes.
 
